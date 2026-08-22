@@ -1,0 +1,102 @@
+.authPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3effa;
+  padding: 16px;
+  font-family: "Book Antiqua", serif;
+}
+
+body.dark .authPage {
+  background: #1c1726;
+}
+
+.authCard {
+  background: #fff;
+  width: 100%;
+  max-width: 360px;
+  padding: 32px 28px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(124, 92, 196, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.authLogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+
+.authLogo .logoIcon {
+  font-size: 26px;
+}
+
+.authLogo .logoText {
+  font-size: 22px;
+  font-weight: 700;
+  color: #7c5cc4;
+}
+
+.authCard h2 {
+  text-align: center;
+  font-size: 18px;
+  margin: 0 0 10px;
+  color: #2e2640;
+  font-family: "Book Antiqua", serif;
+}
+
+.authCard input {
+  padding: 12px 16px;
+  border: 1px solid #e3d9f7;
+  border-radius: 24px;
+  font-size: 14px;
+  outline: none;
+}
+
+.authCard input:focus {
+  border-color: #7c5cc4;
+}
+
+.authCard button {
+  background: #7c5cc4;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.authCard button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.authError {
+  background: #fde2e7;
+  color: #b00020;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  text-align: center;
+  margin: 0;
+}
+
+.authSwitch {
+  text-align: center;
+  font-size: 13px;
+  color: #9a8fb5;
+  margin: 4px 0 0;
+}
+
+.authSwitch a {
+  color: #7c5cc4;
+  font-weight: 600;
+  text-decoration: none;
+}
