@@ -1,16 +1,63 @@
-# React + Vite
+# DayNest
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
 
-Currently, two official plugins are available:
+DayNest is a full-stack task management and daily planning web application designed to help users organize their daily activities and manage their tasks efficiently. Users can create and manage their tasks, organize daily plans, and maintain their personal profiles. The application features a clean.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- User Registration and Login
+- JWT-based Authentication
+- Create and Manage Tasks
+- Organize Daily Plans
+- User Profile Management
+- Dark Mode
+- Responsive User Interface
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+**Frontend:**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Vite
+- JavaScript
+- CSS
+
+**Backend:**
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+
+## Project Structure
+
+```
+DayNest/
+├── backend/
+│   ├── controllers/
+│   │   ├── planController.js
+│   │   └── taskController.js
+│   ├── middleware/
+│   │   └── auth.js
+│   ├── models/
+│   │   ├── planModel.js
+│   │   ├── taskModel.js
+│   │   └── User.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── planRoutes.js
+│   │   └── taskRoutes.js
+│   └── server.js
+│
+└── frontend/
+    └── src/
+        ├── pages/
+        │   ├── Login.jsx
+        │   ├── Signup.jsx
+        │   ├── profile.jsx
+        │   ├── Auth.css
+        │   └── profile.css
+        └── api.js
+```
